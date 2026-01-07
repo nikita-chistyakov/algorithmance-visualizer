@@ -1,0 +1,5 @@
+{
+  "name": "Big-O Visualizer",
+  "description": "An aesthetic tool to visualize algorithmic efficiency and data structure performance using Gemini-powered analysis.",
+  "requestFramePermissions": []
+}
